@@ -15,7 +15,7 @@
 
 ## 如何使用
 
-[下载技能包](./marvis-2026.zip?raw=true)，发送给 Marvis，输入：
+[下载仓库源码 ZIP](https://github.com/NangGongZhiXiao/marvis-year-in-review-2026-cdn/archive/refs/heads/main.zip) 并解压。将解压目录中的文件重新打包为 ZIP（确保 `SKILL.md` 位于 ZIP 根目录），发送给 Marvis，输入：
 
 > 小马，生成我的2026年度报告。
 
